@@ -12,7 +12,7 @@
   },
   "background": {
     "service_worker": "background.js",
-    "scripts": ["domain-utils.js", "background.js"]
+    "scripts": ["background.js"]
   },
   "browser_specific_settings": {
     "gecko": {
