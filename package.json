@@ -7,11 +7,16 @@
     "dev": "node scripts/build-extension.mjs",
     "build": "node scripts/build-extension.mjs",
     "typecheck": "tsc --noEmit",
-    "lint": "npx web-ext lint --source-dir=dist",
+    "lint": "oxlint",
+    "lint:extension": "npx web-ext lint --source-dir=dist",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
     "package": "npx web-ext build --source-dir=dist"
   },
   "devDependencies": {
     "@types/chrome": "*",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "*",
     "vite": "*"
   }

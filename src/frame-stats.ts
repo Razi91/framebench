@@ -56,7 +56,9 @@ export function summarize(values: ArrayLike<number>, longFrameThresholdMs = 50):
   const samples = cleanSamples(values);
   const sampleCount = samples.length;
   const threshold =
-    typeof longFrameThresholdMs === "number" && Number.isFinite(longFrameThresholdMs) && longFrameThresholdMs > 0
+    typeof longFrameThresholdMs === "number" &&
+    Number.isFinite(longFrameThresholdMs) &&
+    longFrameThresholdMs > 0
       ? longFrameThresholdMs
       : 50;
 
